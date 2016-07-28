@@ -1,4 +1,4 @@
-Agriculture, Forestry and Fishery Sector
+## Offered Programs
 
  - [ ] AGRICULTURAL CROPS NC I
  - [ ] AGRICULTURAL CROPS PRODUCTION NC II	
